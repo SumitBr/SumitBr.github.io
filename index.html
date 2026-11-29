@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sumit Barua</title>
+<meta name="description" content="Sumit Barua is a machine learning researcher focused on deep learning for medical image classification. First author of a corneal ulcer classification paper at IEEE I2CACIS 2024. B.Sc. in Computer Science and Engineering, BRAC University.">
+<meta property="og:title" content="Sumit Barua">
+<meta property="og:description" content="Machine learning researcher. Deep learning for medical image classification. First author, IEEE I2CACIS 2024.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#EEF1F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090E1C" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="https://github.com/SumitBr.png?size=64" type="image/png">
+<link rel="apple-touch-icon" href="https://github.com/SumitBr.png?size=180">
+<link rel="preload" href="assets/fonts/bricolage-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sumit Barua","jobTitle":"Senior Business Analyst II","worksFor":{"@type":"Organization","name":"Apex DMIT Ltd."},"alumniOf":{"@type":"CollegeOrUniversity","name":"BRAC University"},"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"email":"sumitbrsumit@gmail.com","knowsAbout":["Machine learning","Deep learning","Computer vision","Medical image classification"],"image":"assets/img/portrait.webp","sameAs":["https://www.linkedin.com/in/sumitbrsumit/","https://github.com/SumitBr","https://www.researchgate.net/profile/Sumit-Barua-5","https://ieeexplore.ieee.org/document/10649833"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="backdrop" aria-hidden="true">
+  <img src="assets/img/cover-soft.webp" alt="" decoding="async">
+  <div class="backdrop-veil"></div>
+</div>
+
+<header class="bar">
+  <div class="bar-in wrap">
+    <a class="mark" href="#top"><img class="mark-photo" src="assets/img/portrait-sm.webp" width="40" height="40" alt=""><span>Sumit Barua</span></a>
+    <nav id="nav" class="nav" aria-label="Primary">
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+      <a href="#builds">Builds</a>
+      <a href="#career">Experience</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#nextgen">Outreach</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="bar-tools">
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch color theme">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+      </button>
+      <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="cover" id="top" aria-labelledby="name">
+    <canvas id="scan" class="cover-canvas" aria-hidden="true"></canvas>
+    <div class="cover-scrim" aria-hidden="true"></div>
+    <div class="hero wrap">
+      <div class="hero-text">
+        <h1 id="name">Sumit Barua</h1>
+        <p class="role">Machine learning researcher. Deep learning for medical image classification.</p>
+        <p class="lede">My IEEE paper uses convolutional neural networks to classify corneal ulcers in fluorescein-stained eye images.</p>
+        <ul class="keyfacts">
+          <li>First author, IEEE I2CACIS 2024.</li>
+          <li>B.Sc. in Computer Science and Engineering, BRAC University, CGPA 3.50.</li>
+          <li>Senior Business Analyst II at Apex DMIT, Dhaka.</li>
+        </ul>
+        <p class="hero-actions">
+          <a class="btn" href="assets/Sumit_Barua_CV.pdf" download>Download CV (PDF)</a>
+          <a class="btn btn-ghost" href="#research">Read the research</a>
+        </p>
+        <p class="hero-links">
+          <a href="https://ieeexplore.ieee.org/document/10649833">The paper</a>
+          <a href="https://www.researchgate.net/profile/Sumit-Barua-5">ResearchGate</a>
+          <a href="https://github.com/SumitBr">GitHub</a>
+          <a href="https://www.linkedin.com/in/sumitbrsumit/">LinkedIn</a>
+          <a href="#contact">Email</a>
+        </p>
+      </div>
+    </div>
+    <p class="hud">
+      <span class="hud-note">Illustrative cornea under cobalt light, generated in your browser. Not patient data.</span>
+      <span class="hud-how"><span class="for-mouse">Move your cursor over the eye.</span><span class="for-touch">Drag across the eye.</span> Noise outside the lens, signal inside it.</span>
+      <span class="hud-key" aria-hidden="true"><i class="ramp"></i>attention</span>
+    </p>
+  </section>
+
+  <!-- Research -->
+  <section class="section" id="research" aria-labelledby="res-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="res-h">Research</h2>
+        <p class="intro">Research interests: machine learning, deep learning, computer vision, and the classification and segmentation of medical images, where a model has to be accurate and clinically relevant.</p>
+      </div>
+
+      <article class="study study-lead">
+        <svg class="glyph" viewBox="0 0 320 240" role="img" aria-label="Illustration of an eye with a small stained patch outlined by a box">
+          <defs>
+            <radialGradient id="iris" cx="50%" cy="50%" r="50%"><stop offset="0.35" stop-color="#2B4FD6"/><stop offset="0.75" stop-color="#1A2B78"/><stop offset="1" stop-color="#0E1640"/></radialGradient>
+            <radialGradient id="stain" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#E6FF4D"/><stop offset="0.6" stop-color="#C8E52C"/><stop offset="1" stop-color="#C8E52C" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="320" height="240" fill="#060A12"/>
+          <circle cx="160" cy="120" r="92" fill="url(#iris)"/>
+          <g fill="none" stroke="#7F95FF" stroke-opacity="0.35" stroke-width="1"><circle cx="160" cy="120" r="76"/><circle cx="160" cy="120" r="60"/><circle cx="160" cy="120" r="44"/></g>
+          <g stroke="#7F95FF" stroke-opacity="0.22" stroke-width="1"><path d="M160 28v184M68 120h184M95 55l130 130M225 55L95 185"/></g>
+          <circle cx="160" cy="120" r="26" fill="#03050A"/>
+          <ellipse cx="196" cy="150" rx="26" ry="18" fill="url(#stain)"/>
+          <rect x="166" y="131" width="60" height="40" rx="2" fill="none" stroke="#C8E52C" stroke-width="1.4" stroke-dasharray="4 3"/>
+        </svg>
+        <div class="study-text">
+          <h3>CNN in Multi-Class Classification of Corneal Ulcer</h3>
+          <p class="meta">June 2023 to 2024, BRAC University, Dhaka</p>
+          <p>A first-author study on classifying corneal ulcers from fluorescein-stained eye images. We fine-tuned pre-trained convolutional networks and designed a custom hierarchical CNN, trained with categorical cross-entropy and the Adam optimizer, with hyperparameters tuned on a validation set. The dataset was SUSTech-SYSU, 712 images.</p>
+          <p class="stat">Validation accuracy <strong>90%</strong></p>
+          <p class="cite">S. Barua, S. Saha, J. Bulbuli, A. Rahman, M. I. S. Fuad, D. F. Dofadar and R. Rahman, “Unlocking Diagnosis Potential: CNN in Multi-Class Classification of Corneal Ulcer,” in <em>2024 IEEE International Conference on Automatic Control and Intelligent Systems (I2CACIS)</em>, Shah Alam, Malaysia, 2024, pp. 385–390. doi: 10.1109/I2CACIS61270.2024.10649833</p>
+          <p class="links">
+            <a href="https://ieeexplore.ieee.org/document/10649833">Paper on IEEE Xplore</a>
+            <a href="https://www.researchgate.net/publication/383587702_Unlocking_Diagnosis_Potential_CNN_in_Multi-Class_Classification_of_Corneal_Ulcer">Paper on ResearchGate</a>
+            <a href="https://hdl.handle.net/10361/29503">BRAC University repository</a>
+            <a href="https://github.com/SumitBr/Classification-of-Corneal-Ulcers">Code on GitHub</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="study">
+        <svg class="glyph" viewBox="0 0 320 240" role="img" aria-label="Illustration of a guideline document with highlighted passages feeding an answer box">
+          <rect width="320" height="240" fill="#060A12"/>
+          <rect x="36" y="44" width="100" height="152" rx="6" fill="#0E1730" stroke="#3A4660"/>
+          <g fill="#3A4660"><rect x="50" y="62" width="72" height="7" rx="3"/><rect x="50" y="80" width="58" height="7" rx="3"/><rect x="50" y="134" width="70" height="7" rx="3"/><rect x="50" y="152" width="52" height="7" rx="3"/><rect x="50" y="170" width="64" height="7" rx="3"/></g>
+          <g fill="#C8E52C"><rect x="50" y="98" width="72" height="7" rx="3"/><rect x="50" y="116" width="60" height="7" rx="3"/></g>
+          <path d="M148 110h34m-9-8l9 8-9 8" fill="none" stroke="#C8E52C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="196" y="72" width="92" height="96" rx="10" fill="#0E1730" stroke="#2B4FD6" stroke-width="1.6"/>
+          <g fill="#7F95FF"><rect x="210" y="90" width="64" height="7" rx="3"/><rect x="210" y="108" width="52" height="7" rx="3"/><rect x="210" y="126" width="60" height="7" rx="3"/></g>
+          <path d="M214 168l-8 16 20-10z" fill="#0E1730" stroke="#2B4FD6" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <div class="study-text">
+          <h3>Medical-Domain RAG for Corneal Ulcer</h3>
+          <p class="meta" data-confirm="Found on your GitHub (Medical-Domain-RAG-Corneal-Ulcer) and not in your CVs. Confirm you want it featured here, and send the start date if you want one shown. The repository was last updated in July 2026.">Project, GitHub repository last updated July 2026</p>
+          <p>A retrieval-augmented generation system that answers questions about corneal ulcer clinical guidelines. It retrieves excerpts from guideline PDFs with FAISS and Sentence Transformer embeddings, then generates answers with a local Llama 3 model run through Ollama, grounded in the retrieved evidence and checked for hallucination.</p>
+          <p class="links"><a href="https://github.com/SumitBr/Medical-Domain-RAG-Corneal-Ulcer">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="study">
+        <svg class="glyph" viewBox="0 0 320 240" role="img" aria-label="Illustration of an axial brain scan with a bright region outlined by a dashed contour">
+          <defs>
+            <radialGradient id="tissue" cx="50%" cy="48%" r="55%"><stop offset="0" stop-color="#6D7787"/><stop offset="0.8" stop-color="#4A5362"/><stop offset="1" stop-color="#2A303B"/></radialGradient>
+            <radialGradient id="lesion" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FCE88B"/><stop offset="0.5" stop-color="#F28A1B"/><stop offset="1" stop-color="#B8345A" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="320" height="240" fill="#060A12"/>
+          <ellipse cx="160" cy="120" rx="82" ry="98" fill="none" stroke="#C4CBD6" stroke-width="5" stroke-opacity="0.8"/>
+          <ellipse cx="160" cy="120" rx="72" ry="88" fill="url(#tissue)"/>
+          <path d="M160 34c-4 24 5 40-2 62s4 42-1 64 3 36 3 44" fill="none" stroke="#1B2029" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="146" cy="116" rx="9" ry="22" fill="#14181F"/><ellipse cx="174" cy="116" rx="9" ry="22" fill="#14181F"/>
+          <g fill="none" stroke="#2D3440" stroke-width="2" stroke-linecap="round"><path d="M104 96c14-8 22 6 34-2M110 142c12-10 20 4 32-4M182 90c12-8 24 4 36-4M184 144c12-8 22 6 34-2M120 64c10 6 18-2 26 2M176 62c10 4 20-2 28 4"/></g>
+          <ellipse cx="204" cy="94" rx="24" ry="20" fill="url(#lesion)"/>
+          <path d="M184 90c2-14 18-24 32-18 12 6 14 22 6 32-8 12-26 14-34 4-4-5-5-12-4-18z" fill="none" stroke="#C8E52C" stroke-width="1.6" stroke-dasharray="4 3"/>
+        </svg>
+        <div class="study-text">
+          <h3>Brain Tumor Detection</h3>
+          <p class="meta" data-confirm="Dates come from the CV (Dec 2024 to ongoing). Confirm them. I could not find a brain-tumor repository on your GitHub, so the link below goes to your profile. Send the repository name, or make it public.">Project, December 2024 to ongoing</p>
+          <p>A deep learning model that classifies and segments brain tumors in MRI scans. Current work focuses on validating the model’s performance and its clinical relevance, while keeping up with research in medical imaging and AI.</p>
+          <p class="links"><a href="https://github.com/SumitBr">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="study">
+        <svg class="glyph" viewBox="0 0 320 240" role="img" aria-label="Illustration of lines of text with a few highlighted">
+          <rect width="320" height="240" fill="#060A12"/>
+          <g fill="#3A4660"><rect x="56" y="48" width="208" height="9" rx="4"/><rect x="56" y="72" width="168" height="9" rx="4"/><rect x="56" y="120" width="196" height="9" rx="4"/><rect x="56" y="144" width="132" height="9" rx="4"/><rect x="56" y="192" width="176" height="9" rx="4"/></g>
+          <g fill="#C8E52C"><rect x="56" y="96" width="184" height="9" rx="4"/><rect x="56" y="168" width="152" height="9" rx="4"/></g>
+          <g fill="none" stroke="#C8E52C" stroke-width="1.4" stroke-dasharray="4 3"><rect x="48" y="88" width="204" height="25" rx="3"/><rect x="48" y="160" width="172" height="25" rx="3"/></g>
+        </svg>
+        <div class="study-text">
+          <h3>Fake News Detection</h3>
+          <p class="meta">Project, July to August 2022</p>
+          <p>Machine learning against misinformation. I built detectors with Logistic Regression, Support Vector Machines and Decision Trees, then tested them on several datasets, improving accuracy and precision.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education" aria-labelledby="edu-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="edu-h">Education</h2>
+      </div>
+      <div class="degree">
+        <h3>B.Sc. in Computer Science and Engineering</h3>
+        <p>BRAC University, Dhaka</p>
+        <p class="meta">May 2019 to April 2024</p>
+        <p class="gpa" data-confirm="US and European admissions offices expect the grading scale. If BRAC University’s scale is 4.00, I can write “3.50 / 4.00”.">CGPA 3.50</p>
+      </div>
+
+      <h3 class="sub">Certificates</h3>
+      <div class="creds">
+        <figure class="cert">
+          <button class="zoom" type="button" data-full="assets/img/cert-advanced-prompt-engineering.webp" data-caption="Advanced Prompt Engineering, Simplilearn SkillUP, 30 June 2026">
+            <img src="assets/img/cert-advanced-prompt-engineering.webp" width="1200" height="848" loading="lazy" alt="Simplilearn SkillUP certificate of completion for Advanced Prompt Engineering, awarded to Sumit Barua on 30 June 2026">
+          </button>
+          <figcaption><strong>Advanced Prompt Engineering</strong><br>Simplilearn SkillUP, 30 June 2026. Certificate code 10410201.</figcaption>
+        </figure>
+        <figure class="cert">
+          <button class="zoom" type="button" data-full="assets/img/cert-conflict-management.webp" data-caption="Conflict Management: Resolving Conflicts With Confidence, Alison, 27 March 2026">
+            <img src="assets/img/cert-conflict-management.webp" width="1123" height="794" loading="lazy" alt="Alison certificate for Conflict Management: Resolving Conflicts With Confidence, awarded to Sumit Barua">
+          </button>
+          <figcaption><strong>Conflict Management: Resolving Conflicts With Confidence</strong><br><span data-confirm="The certificate’s verification link is empty. Add the link if Alison gave you one.">Alison, CPD certified, 27 March 2026. Certificate code 7399-57278416.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Builds -->
+  <section class="section" id="builds" aria-labelledby="build-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="build-h">Things I’ve built</h2>
+        <p class="intro">Hardware projects that run on sensors and real-time data.</p>
+      </div>
+      <div class="builds">
+        <article class="build">
+          <h3>Smart Stick for Blind People</h3>
+          <p>Ultrasonic sensors cover the front, left and right, so the stick can identify obstacles in real time and help people with visual impairments travel more independently.</p>
+        </article>
+        <article class="build">
+          <h3>Smart Parking System</h3>
+          <p>Authorized users get secure access without paper tickets. Slot availability updates in real time, and when the system detects a fire it raises an alarm to call for help and triggers water jets.</p>
+        </article>
+        <article class="build">
+          <h3>Smart Home Automation System</h3>
+          <p>Adjusts appliances and systems from real-time sensor data to cut energy use and utility costs and reduce environmental impact, while keeping comfort levels.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="career" aria-labelledby="career-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="career-h">Experience at Apex DMIT</h2>
+        <p class="intro" data-confirm="No duties are listed because none appear in your CV or LinkedIn, and I do not invent them. If you send 2 or 3 factual lines about what you analyze or deliver, I will add them here.">I work as an analyst at Apex DMIT in Dhaka. Business Analyst in August 2024, Senior Business Analyst II in October 2026.</p>
+      </div>
+
+      <div class="trace" id="trace" aria-hidden="true"></div>
+      <p class="legend" aria-hidden="true">
+        <span class="k k-promo">Promotion</span>
+        <span class="k k-award">Recognition</span>
+        <span class="k k-cert">Certification</span>
+      </p>
+
+      <ol class="roles">
+        <li class="role-col">
+          <h3>Business Analyst</h3>
+          <p class="when">August 2024 to September 2025<br>1 year 2 months</p>
+          <ul class="moments">
+            <li data-kind="join">Joined Apex DMIT Ltd., Banani, Dhaka</li>
+          </ul>
+        </li>
+        <li class="role-col">
+          <h3>Senior Business Analyst</h3>
+          <p class="when">October 2025 to September 2026<br>1 year</p>
+          <ul class="moments">
+            <li data-kind="promo">Promoted from Business Analyst</li>
+            <li data-kind="award">Manager’s Excellence Award, Q4 2025</li>
+            <li data-kind="cert">Conflict Management, Alison, 27 March 2026</li>
+            <li data-kind="award">Certificate of Appreciation, Q2 2026</li>
+            <li data-kind="cert">Advanced Prompt Engineering, 30 June 2026</li>
+          </ul>
+        </li>
+        <li class="role-col is-now">
+          <h3>Senior Business Analyst II</h3>
+          <p class="when">October 2026 to present</p>
+          <ul class="moments">
+            <li data-kind="promo">Promoted from Senior Business Analyst</li>
+          </ul>
+        </li>
+      </ol>
+
+      <blockquote class="motto">
+        <p>Success comes from a strong analytical mindset, teamwork, and a passion!</p>
+        <footer>From my LinkedIn profile</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Recognition -->
+  <section class="section" id="recognition" aria-labelledby="rec-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="rec-h">Recognition</h2>
+        <p class="intro">Apex DMIT’s quarterly reward program recognized my performance twice. The certificates are shown as awarded.</p>
+      </div>
+
+      <article class="feature">
+        <div class="feature-text">
+          <h3>Manager’s Excellence Award</h3>
+          <p class="meta" data-confirm="You described the Best Employee Award as “Employee of the quarter, exemplary performance”. I applied that to the Manager’s Excellence Award. Tell me if it is the Certificate of Appreciation instead, or both.">Q4 2025. Employee of the quarter, exemplary performance.</p>
+          <blockquote class="cert-quote">
+            <p>In recognition of Relentless Dedication, Sincerity, and Perseverance during Q4 2025, based on your manager’s nomination.</p>
+          </blockquote>
+          <p class="signed" data-confirm="Certificate wording is transcribed from the photos. Please check it against the originals.">Signed by Rashedul Hasan Nishat, Deputy Manager.</p>
+        </div>
+        <div class="photos">
+          <figure class="photo">
+            <button class="zoom" type="button" data-full="assets/img/award-q4-2025-a.webp" data-caption="Manager’s Excellence Award, Q4 2025">
+              <img src="assets/img/award-q4-2025-a.webp" width="1400" height="933" loading="lazy" alt="Sumit Barua receiving the Manager’s Excellence Award certificate at the Apex DMIT quarterly reward program">
+            </button>
+          </figure>
+          <figure class="photo">
+            <button class="zoom" type="button" data-full="assets/img/award-q4-2025-b.webp" data-caption="Manager’s Excellence Award, Q4 2025, with colleagues">
+              <img src="assets/img/award-q4-2025-b.webp" width="1400" height="961" loading="lazy" alt="Sumit Barua holding the Manager’s Excellence Award certificate with three colleagues">
+            </button>
+          </figure>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <h3>Certificate of Appreciation</h3>
+          <p class="meta">Q2 2026</p>
+          <blockquote class="cert-quote">
+            <p>In recognition of your outstanding effort, sincerity, and impactful contribution during Q2, 2026.</p>
+          </blockquote>
+          <p class="signed">Signed by Md Sadiqur Rahman, Deputy Managing Director.</p>
+        </div>
+        <div class="photos">
+          <figure class="photo">
+            <button class="zoom" type="button" data-full="assets/img/award-q2-2026.webp" data-caption="Certificate of Appreciation, Q2 2026">
+              <img src="assets/img/award-q2-2026.webp" width="1400" height="1046" loading="lazy" alt="Sumit Barua receiving the Certificate of Appreciation at an Apex DMIT town hall">
+            </button>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Outreach -->
+  <section class="section" id="nextgen" aria-labelledby="ng-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="ng-h">Apex NextGen</h2>
+        <p class="intro">Apex DMIT launched Apex NextGen to provide computer labs to disadvantaged schools.</p>
+      </div>
+
+      <article class="feature">
+        <div class="feature-text">
+          <h3>Visiting schools</h3>
+          <p data-confirm="School names, visit dates and your exact role are not given, so none are stated. Please also confirm that Apex and the schools are happy for the students’ photos to be public.">I have visited these schools to introduce students to information technology and help them keep up with the world. I am proud to be part of this program.</p>
+        </div>
+        <div class="photos">
+          <figure class="photo">
+            <button class="zoom" type="button" data-full="assets/img/nextgen-banner.webp" data-caption="Students and Apex DMIT staff at a school visit, in front of The NextGen Lab banner">
+              <img src="assets/img/nextgen-banner.webp" width="1400" height="1006" loading="lazy" alt="Students in blue uniforms and three men posing in a classroom, in front of a banner that reads The NextGen Lab, Tomorrow starts here, with the Apex Group and Apex DMIT logos">
+            </button>
+          </figure>
+          <figure class="photo">
+            <button class="zoom" type="button" data-full="assets/img/nextgen-visit.webp" data-caption="Students and Apex DMIT staff at a school visit">
+              <img src="assets/img/nextgen-visit.webp" width="1400" height="1050" loading="lazy" alt="A group of students in blue uniforms standing in a classroom with a woman on the left and a man on the right">
+            </button>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="about-h">About</h2>
+      </div>
+
+      <div class="about">
+        <figure class="portrait">
+          <img src="assets/img/portrait.webp" width="1000" height="1250" loading="lazy" alt="Black-and-white portrait of Sumit Barua, smiling, seated outdoors with trees blurred behind him">
+        </figure>
+        <div class="about-text">
+          <p>I graduated in Computer Science and Engineering from BRAC University in April 2024 with a CGPA of 3.50. My research is in computer vision for healthcare. I am first author of a corneal ulcer classification paper in the proceedings of IEEE I2CACIS 2024, and I am building a brain tumor classification and segmentation model for MRI.</p>
+          <p>Since August 2024 I have worked as an analyst at Apex DMIT in Dhaka, now as a Senior Business Analyst II. Right now I’m also working on an image-processing project.</p>
+          <p>Outside work I play guitar and sing. In 2017 and 2018 I volunteered with the Durbar Foundation in Cumilla, a non-profit that provides free education, where I raised funds for educational equipment and taught the children.</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Toolkit</h3>
+      <div class="toolkit">
+        <div>
+          <h4>Languages</h4>
+          <ul><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>SQL</li></ul>
+        </div>
+        <div>
+          <h4>Machine learning and data</h4>
+          <ul><li>Deep Learning</li><li>Machine Learning</li><li>Computer Vision</li><li>Matplotlib</li><li>Ollama</li><li>Sentence Transformers</li><li>Feature Analysis &amp; Testing</li></ul>
+        </div>
+        <div>
+          <h4>Hardware and IoT</h4>
+          <ul><li>Arduino</li><li>Raspberry Pi</li><li>Sensors</li><li>Circuit Design</li><li>PCB Layout</li><li>Proteus</li></ul>
+        </div>
+        <div>
+          <h4>Tools and fundamentals</h4>
+          <ul><li>VS Code</li><li>Git</li><li>MS Office</li><li>Data Structures and Algorithms</li><li>Object-Oriented Programming</li><li>Product Lifecycle</li></ul>
+        </div>
+      </div>
+      <p class="spoken meta">Languages spoken: English and Bangla.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="contact-h">Contact</h2>
+        <p class="intro" data-confirm="Invitation line written for the admissions audience. Edit freely, for example to name programs or intakes.">I’m glad to talk about graduate research in machine learning, deep learning and medical image classification.</p>
+      </div>
+      <p class="mail"><a id="mail" href="mailto:sumitbrsumit@gmail.com">sumitbrsumit@gmail.com</a></p>
+      <p class="mail-tools"><button type="button" class="text-btn" id="copy">Copy email address</button><span id="copied" role="status"></span></p>
+      <p class="phone"><span class="meta">Phone</span> <a href="tel:+8801521526029">+880 1521 526029</a></p>
+      <p class="contact-actions"><a class="btn" href="assets/Sumit_Barua_CV.pdf" download>Download CV (PDF)</a></p>
+      <ul class="elsewhere">
+        <li><a href="https://www.linkedin.com/in/sumitbrsumit/">LinkedIn</a></li>
+        <li><a href="https://www.researchgate.net/profile/Sumit-Barua-5">ResearchGate</a></li>
+        <li><a href="https://github.com/SumitBr">GitHub</a></li>
+        <li><a href="https://ieeexplore.ieee.org/document/10649833">IEEE Xplore</a></li>
+        <li>Dhaka, Bangladesh</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Repositories -->
+  <section class="section" id="code" aria-labelledby="code-h">
+    <div class="wrap">
+      <div class="head head-gh">
+        <img class="gh-photo" data-gh src="https://github.com/SumitBr.png?size=120" width="60" height="60" alt="">
+        <h2 id="code-h">Code on GitHub</h2>
+        <p class="intro">The repositories behind my research and projects. <a href="https://github.com/SumitBr">See everything on GitHub</a>.</p>
+      </div>
+      <ul class="repos" id="repos">
+        <li class="repo">
+          <h3><a href="https://github.com/SumitBr/Classification-of-Corneal-Ulcers">Classification-of-Corneal-Ulcers</a></h3>
+          <div><p>A Deep Learning Approach for Automated Classification of Corneal Ulcers. Compares VGG16, ResNet50, InceptionV3 and InceptionResNetV2 in Jupyter notebooks.</p><p class="repo-meta"><span>Jupyter Notebook</span></p></div>
+        </li>
+        <li class="repo">
+          <h3><a href="https://github.com/SumitBr/Medical-Domain-RAG-Corneal-Ulcer">Medical-Domain-RAG-Corneal-Ulcer</a></h3>
+          <div><p>Retrieval-augmented generation over corneal ulcer clinical guidelines, with a local Llama 3 model, FAISS and Sentence Transformers.</p><p class="repo-meta"><span>Jupyter Notebook</span></p></div>
+        </li>
+        <li class="repo">
+          <h3><a href="https://github.com/SumitBr/Cryptography-and-Cryptanalysis">Cryptography-and-Cryptanalysis</a></h3>
+          <div><p>Python notebooks implementing classical and modern cryptography and cryptanalysis: ciphers, CBC-MAC, A5/1, hashing, RSA, a cube root attack, Diffie-Hellman and steganography.</p><p class="repo-meta"><span>Jupyter Notebook</span></p></div>
+        </li>
+        <li class="repo">
+          <h3><a href="https://github.com/SumitBr/Fake-News-Detection">Fake-News-Detection</a></h3>
+          <div><p>Classifies news articles as fake or real with TF-IDF features, Logistic Regression and a linear SVM, scored on accuracy, precision, recall and F1.</p><p class="repo-meta"><span>Jupyter Notebook</span></p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© 2026 Sumit Barua</p>
+    <p>The colors are cobalt and fluorescein, the light and dye of the corneal stain exam behind my first paper.</p>
+  </div>
+</footer>
+
+<button class="quote-btn" id="quote-btn" type="button" aria-expanded="false" aria-controls="quote-card">
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 18v-5.2C4 8.6 6.3 6 10 5.4l.5 1.7C8.6 7.7 7.7 9 7.6 10.6H10V18H4zm9.5 0v-5.2c0-4.2 2.3-6.8 6-7.4l.5 1.7c-1.9.6-2.8 1.9-2.9 3.5H20V18h-6.5z"/></svg>
+  <span>Quote</span>
+</button>
+<div class="quote-card" id="quote-card" role="dialog" aria-label="A quote" hidden>
+  <blockquote>
+    <span class="sr-only" id="quote-sr" aria-live="polite"></span>
+    <div class="q-stage" id="quote-stage" aria-hidden="true" title="Click to show the whole quote">
+      <p class="q-ghost" id="quote-ghost"></p>
+      <p class="q-type" id="quote-text"></p>
+    </div>
+    <footer id="quote-author" aria-hidden="true"></footer>
+  </blockquote>
+  <div class="quote-actions">
+    <button type="button" class="text-btn" id="quote-next">Another quote</button>
+    <button type="button" class="text-btn" id="quote-close">Close</button>
+  </div>
+</div>
+
+<dialog id="lightbox" aria-label="Enlarged image">
+  <form method="dialog"><button class="close" aria-label="Close enlarged image">Close</button></form>
+  <img alt="" id="lightbox-img">
+  <p id="lightbox-cap"></p>
+</dialog>
+
+<script src="js/scan.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
